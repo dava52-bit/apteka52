@@ -1,0 +1,9 @@
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/apteka_praktica.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/edit_cache.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/list_install_components.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/install.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/install/local.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/install/strip.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/apteka_praktica_autogen_timestamp_deps.dir
+C:/Users/ASUS/Documents/apteka_praktica/build/epstein-Debug/CMakeFiles/apteka_praktica_autogen.dir
